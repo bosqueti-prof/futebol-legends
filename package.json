@@ -1,0 +1,19 @@
+{
+  "name": "futebol-legends",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jogo de cartas colecionáveis e simulação multiplayer de futebol em tempo real.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/simulation.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}
