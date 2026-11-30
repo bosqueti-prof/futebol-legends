@@ -1,0 +1,701 @@
+[
+  {
+    "id": "ronaldo-fenomeno",
+    "name": "Ronaldo Fenômeno",
+    "shortName": "Ronaldo R9",
+    "nationality": "Brasil",
+    "era": "1996-2002",
+    "position": "Atacante",
+    "rarity": "Mítica",
+    "jersey": 9,
+    "attributes": {
+      "velocidade": 97,
+      "finalizacao": 98,
+      "drible": 97,
+      "passe": 82,
+      "fisico": 89,
+      "defesa": 32,
+      "inteligencia": 94
+    },
+    "traits": [
+      "Arrancada Explosiva",
+      "Pedalada Letal",
+      "Finalização Fria"
+    ],
+    "description": "Imparável em velocidade e drible curto. No auge entre Barcelona, Inter e Copa de 2002, redefiniu o papel do centroavante moderno."
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "shortName": "Pelé",
+    "nationality": "Brasil",
+    "era": "1958-1970",
+    "position": "Atacante",
+    "rarity": "Mítica",
+    "jersey": 10,
+    "attributes": {
+      "velocidade": 94,
+      "finalizacao": 98,
+      "drible": 96,
+      "passe": 93,
+      "fisico": 90,
+      "defesa": 56,
+      "inteligencia": 98
+    },
+    "traits": [
+      "Rei do Futebol",
+      "Ambidestro Completo",
+      "Impulsão Sobrenatural"
+    ],
+    "description": "Atleta completo com domínio absoluto de todos os fundamentos ofensivos, visão periférica e poder de decisão em finais."
+  },
+  {
+    "id": "diego-maradona",
+    "name": "Diego Maradona",
+    "shortName": "Maradona",
+    "nationality": "Argentina",
+    "era": "1986-1990",
+    "position": "Meio-campista",
+    "rarity": "Mítica",
+    "jersey": 10,
+    "attributes": {
+      "velocidade": 92,
+      "finalizacao": 93,
+      "drible": 99,
+      "passe": 96,
+      "fisico": 84,
+      "defesa": 42,
+      "inteligencia": 98
+    },
+    "traits": [
+      "Canhota Mágica",
+      "Centro de Gravidade Baixo",
+      "Líder Técnico"
+    ],
+    "description": "Gênio criativo capaz de desmontar defesas inteiras sozinho com condução colada ao pé e passes milimétricos."
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "shortName": "Messi",
+    "nationality": "Argentina",
+    "era": "2011-2015",
+    "position": "Ponta",
+    "rarity": "Mítica",
+    "jersey": 10,
+    "attributes": {
+      "velocidade": 94,
+      "finalizacao": 97,
+      "drible": 99,
+      "passe": 97,
+      "fisico": 78,
+      "defesa": 38,
+      "inteligencia": 99
+    },
+    "traits": [
+      "Falso 9",
+      "Chute Colocado",
+      "Visão Cirúrgica"
+    ],
+    "description": "Combinação histórica de artilheiro recordista e armador supremo, com aceleração instantânea e leitura espacial única."
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "shortName": "C. Ronaldo",
+    "nationality": "Portugal",
+    "era": "2013-2018",
+    "position": "Atacante",
+    "rarity": "Mítica",
+    "jersey": 7,
+    "attributes": {
+      "velocidade": 95,
+      "finalizacao": 98,
+      "drible": 91,
+      "passe": 84,
+      "fisico": 95,
+      "defesa": 38,
+      "inteligencia": 93
+    },
+    "traits": [
+      "Cabeceio Mortal",
+      "Chute Potente",
+      "Mentalidade Decisiva"
+    ],
+    "description": "Máquina de gols com potência física extraordinária, jogo aéreo dominante e eficiência máxima dentro da área."
+  },
+  {
+    "id": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "shortName": "Zidane",
+    "nationality": "França",
+    "era": "1998-2002",
+    "position": "Meio-campista",
+    "rarity": "Lendária",
+    "jersey": 5,
+    "attributes": {
+      "velocidade": 81,
+      "finalizacao": 88,
+      "drible": 96,
+      "passe": 96,
+      "fisico": 86,
+      "defesa": 64,
+      "inteligencia": 97
+    },
+    "traits": [
+      "Roleta Marselhesa",
+      "Controle Orientado",
+      "Maestro"
+    ],
+    "description": "Elegância absoluta no meio-campo, controle de bola sob pressão e capacidade rara de ditar o ritmo de grandes jogos."
+  },
+  {
+    "id": "ronaldinho-gaucho",
+    "name": "Ronaldinho Gaúcho",
+    "shortName": "Ronaldinho",
+    "nationality": "Brasil",
+    "era": "2004-2006",
+    "position": "Ponta",
+    "rarity": "Lendária",
+    "jersey": 10,
+    "attributes": {
+      "velocidade": 93,
+      "finalizacao": 89,
+      "drible": 98,
+      "passe": 95,
+      "fisico": 82,
+      "defesa": 36,
+      "inteligencia": 95
+    },
+    "traits": [
+      "Elástico",
+      "Passe Olhando pro Lado",
+      "Bola Parada"
+    ],
+    "description": "Imprevisibilidade pura no um contra um, aliando alegria técnica, criatividade e assistências geniais."
+  },
+  {
+    "id": "johan-cruyff",
+    "name": "Johan Cruyff",
+    "shortName": "Cruyff",
+    "nationality": "Holanda",
+    "era": "1971-1974",
+    "position": "Meio-campista",
+    "rarity": "Lendária",
+    "jersey": 14,
+    "attributes": {
+      "velocidade": 91,
+      "finalizacao": 90,
+      "drible": 96,
+      "passe": 95,
+      "fisico": 79,
+      "defesa": 52,
+      "inteligencia": 99
+    },
+    "traits": [
+      "Giro de Cruyff",
+      "Futebol Total",
+      "Arquiteto Tático"
+    ],
+    "description": "Cérebro do Futebol Total, movimentava-se por todo o campo criando superioridade numérica e linhas de passe."
+  },
+  {
+    "id": "thierry-henry",
+    "name": "Thierry Henry",
+    "shortName": "Henry",
+    "nationality": "França",
+    "era": "2002-2005",
+    "position": "Atacante",
+    "rarity": "Lendária",
+    "jersey": 14,
+    "attributes": {
+      "velocidade": 96,
+      "finalizacao": 94,
+      "drible": 92,
+      "passe": 87,
+      "fisico": 85,
+      "defesa": 36,
+      "inteligencia": 92
+    },
+    "traits": [
+      "Chapada no Canto",
+      "Transição Rápida",
+      "Mobilidade"
+    ],
+    "description": "Atacante letal em contra-ataques, partindo da esquerda em velocidade para finalizar com precisão cirúrgica."
+  },
+  {
+    "id": "romario",
+    "name": "Romário",
+    "shortName": "Romário",
+    "nationality": "Brasil",
+    "era": "1993-1994",
+    "position": "Atacante",
+    "rarity": "Lendária",
+    "jersey": 11,
+    "attributes": {
+      "velocidade": 90,
+      "finalizacao": 97,
+      "drible": 93,
+      "passe": 81,
+      "fisico": 77,
+      "defesa": 28,
+      "inteligencia": 95
+    },
+    "traits": [
+      "Gênio da Pequena Área",
+      "Toque de Bico",
+      "Frieza Extrema"
+    ],
+    "description": "Mestre dos espaços curtos dentro da área, com arranque de 5 metros fulminante e finalização de primeiro toque."
+  },
+  {
+    "id": "xavi-hernandez",
+    "name": "Xavi Hernández",
+    "shortName": "Xavi",
+    "nationality": "Espanha",
+    "era": "2008-2012",
+    "position": "Meio-campista",
+    "rarity": "Épica",
+    "jersey": 6,
+    "attributes": {
+      "velocidade": 76,
+      "finalizacao": 78,
+      "drible": 91,
+      "passe": 98,
+      "fisico": 74,
+      "defesa": 74,
+      "inteligencia": 98
+    },
+    "traits": [
+      "Metrônomo",
+      "Giro 360°",
+      "Posse Absoluta"
+    ],
+    "description": "O cérebro da posse de bola moderna, raramente errava um passe e controlava o tempo de cada ataque."
+  },
+  {
+    "id": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "shortName": "Iniesta",
+    "nationality": "Espanha",
+    "era": "2009-2012",
+    "position": "Meio-campista",
+    "rarity": "Épica",
+    "jersey": 8,
+    "attributes": {
+      "velocidade": 83,
+      "finalizacao": 82,
+      "drible": 96,
+      "passe": 96,
+      "fisico": 72,
+      "defesa": 68,
+      "inteligencia": 97
+    },
+    "traits": [
+      "La Croqueta",
+      "Quebra de Linhas",
+      "Decisivo em Finais"
+    ],
+    "description": "Especialista em escapar da marcação dupla em espaços reduzidos e conectar o meio ao ataque."
+  },
+  {
+    "id": "lothar-matthaus",
+    "name": "Lothar Matthäus",
+    "shortName": "Matthäus",
+    "nationality": "Alemanha",
+    "era": "1988-1991",
+    "position": "Volante",
+    "rarity": "Lendária",
+    "jersey": 10,
+    "attributes": {
+      "velocidade": 87,
+      "finalizacao": 88,
+      "drible": 86,
+      "passe": 91,
+      "fisico": 93,
+      "defesa": 91,
+      "inteligencia": 94
+    },
+    "traits": [
+      "Motor Box-to-Box",
+      "Bomba de Longa Distância",
+      "Liderança"
+    ],
+    "description": "Volante total capaz de desarmar na própria área e chegar chutando forte na entrada da área adversária."
+  },
+  {
+    "id": "claude-makelele",
+    "name": "Claude Makélélé",
+    "shortName": "Makélélé",
+    "nationality": "França",
+    "era": "2001-2006",
+    "position": "Volante",
+    "rarity": "Rara",
+    "jersey": 4,
+    "attributes": {
+      "velocidade": 82,
+      "finalizacao": 60,
+      "drible": 80,
+      "passe": 86,
+      "fisico": 88,
+      "defesa": 95,
+      "inteligencia": 93
+    },
+    "traits": [
+      "Cão de Guarda",
+      "Cobertura Tática",
+      "Passe Simples"
+    ],
+    "description": "Definiu a posição de primeiro volante moderno com leitura defensiva impecável e desarmes limpos."
+  },
+  {
+    "id": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "shortName": "Pirlo",
+    "nationality": "Itália",
+    "era": "2006-2012",
+    "position": "Volante",
+    "rarity": "Épica",
+    "jersey": 21,
+    "attributes": {
+      "velocidade": 70,
+      "finalizacao": 82,
+      "drible": 88,
+      "passe": 98,
+      "fisico": 73,
+      "defesa": 75,
+      "inteligencia": 97
+    },
+    "traits": [
+      "Regista",
+      "Lançamento Longo",
+      "Falta Cirúrgica"
+    ],
+    "description": "Armador recuado que transformava a saída de bola em arma ofensiva com lançamentos de 40 metros."
+  },
+  {
+    "id": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "shortName": "Maldini",
+    "nationality": "Itália",
+    "era": "1993-1996",
+    "position": "Zagueiro",
+    "rarity": "Mítica",
+    "jersey": 3,
+    "attributes": {
+      "velocidade": 88,
+      "finalizacao": 56,
+      "drible": 78,
+      "passe": 85,
+      "fisico": 91,
+      "defesa": 98,
+      "inteligencia": 97
+    },
+    "traits": [
+      "Carrinho Perfeito",
+      "Antecipação",
+      "Polivalência Defensiva"
+    ],
+    "description": "Referência suprema na arte de defender sem fazer falta, atuando em altíssimo nível como zagueiro ou lateral."
+  },
+  {
+    "id": "franz-beckenbauer",
+    "name": "Franz Beckenbauer",
+    "shortName": "Beckenbauer",
+    "nationality": "Alemanha",
+    "era": "1972-1976",
+    "position": "Zagueiro",
+    "rarity": "Lendária",
+    "jersey": 5,
+    "attributes": {
+      "velocidade": 85,
+      "finalizacao": 78,
+      "drible": 88,
+      "passe": 94,
+      "fisico": 88,
+      "defesa": 95,
+      "inteligencia": 98
+    },
+    "traits": [
+      "O Kaiser",
+      "Líbero Construtor",
+      "Saída Elegante"
+    ],
+    "description": "Inventou o líbero moderno, unindo solidez defensiva com qualidade de meia armador na saída de jogo."
+  },
+  {
+    "id": "franko-baresi",
+    "name": "Franco Baresi",
+    "shortName": "Baresi",
+    "nationality": "Itália",
+    "era": "1988-1994",
+    "position": "Zagueiro",
+    "rarity": "Épica",
+    "jersey": 6,
+    "attributes": {
+      "velocidade": 84,
+      "finalizacao": 54,
+      "drible": 76,
+      "passe": 86,
+      "fisico": 87,
+      "defesa": 97,
+      "inteligencia": 96
+    },
+    "traits": [
+      "Linha de Impedimento",
+      "Comandante da Zaga",
+      "Tempo de Bola"
+    ],
+    "description": "Líder da histórica defesa do Milan, mestre na linha de impedimento e na cobertura defensiva."
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "shortName": "S. Ramos",
+    "nationality": "Espanha",
+    "era": "2014-2018",
+    "position": "Zagueiro",
+    "rarity": "Épica",
+    "jersey": 4,
+    "attributes": {
+      "velocidade": 84,
+      "finalizacao": 74,
+      "drible": 75,
+      "passe": 83,
+      "fisico": 93,
+      "defesa": 93,
+      "inteligencia": 89
+    },
+    "traits": [
+      "Cabeceio nos Acréscimos",
+      "Duelo Físico",
+      "Garra"
+    ],
+    "description": "Zagueiro agressivo, dominante no jogo aéreo ofensivo e defensivo, com personalidade para momentos decisivos."
+  },
+  {
+    "id": "cafu",
+    "name": "Cafu",
+    "shortName": "Cafu",
+    "nationality": "Brasil",
+    "era": "1998-2002",
+    "position": "Lateral",
+    "rarity": "Lendária",
+    "jersey": 2,
+    "attributes": {
+      "velocidade": 93,
+      "finalizacao": 70,
+      "drible": 86,
+      "passe": 87,
+      "fisico": 92,
+      "defesa": 88,
+      "inteligencia": 89
+    },
+    "traits": [
+      "Fôlego Infinito",
+      "Apoio Constante",
+      "Cruzamento Preciso"
+    ],
+    "description": "Lateral direito incansável, dominava todo o corredor lateral com vigor físico e regularidade."
+  },
+  {
+    "id": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "shortName": "R. Carlos",
+    "nationality": "Brasil",
+    "era": "1998-2002",
+    "position": "Lateral",
+    "rarity": "Lendária",
+    "jersey": 6,
+    "attributes": {
+      "velocidade": 96,
+      "finalizacao": 86,
+      "drible": 85,
+      "passe": 86,
+      "fisico": 91,
+      "defesa": 85,
+      "inteligencia": 86
+    },
+    "traits": [
+      "Canhão de Esquerda",
+      "Velocidade Máxima",
+      "Cobertura Rápida"
+    ],
+    "description": "Explosão muscular incomparável na lateral esquerda e um dos chutes mais potentes da história."
+  },
+  {
+    "id": "philipp-lahm",
+    "name": "Philipp Lahm",
+    "shortName": "Lahm",
+    "nationality": "Alemanha",
+    "era": "2012-2014",
+    "position": "Lateral",
+    "rarity": "Épica",
+    "jersey": 21,
+    "attributes": {
+      "velocidade": 86,
+      "finalizacao": 68,
+      "drible": 86,
+      "passe": 91,
+      "fisico": 79,
+      "defesa": 91,
+      "inteligencia": 96
+    },
+    "traits": [
+      "Lateral Construtor",
+      "Desarme Limpo",
+      "QI Tático"
+    ],
+    "description": "Inteligência tática rara, capaz de atuar nas duas laterais e como volante com precisão cirúrgica."
+  },
+  {
+    "id": "garrincha",
+    "name": "Garrincha",
+    "shortName": "Garrincha",
+    "nationality": "Brasil",
+    "era": "1958-1962",
+    "position": "Ponta",
+    "rarity": "Lendária",
+    "jersey": 7,
+    "attributes": {
+      "velocidade": 94,
+      "finalizacao": 87,
+      "drible": 99,
+      "passe": 89,
+      "fisico": 80,
+      "defesa": 34,
+      "inteligencia": 90
+    },
+    "traits": [
+      "Drible Imparável",
+      "Finta de Corpo",
+      "Linha de Fundo"
+    ],
+    "description": "O maior driblador de ponta da história; mesmo quando os marcadores sabiam que ele cortaria para a direita, ninguém parava."
+  },
+  {
+    "id": "lev-yashin",
+    "name": "Lev Yashin",
+    "shortName": "Yashin",
+    "nationality": "União Soviética",
+    "era": "1960-1963",
+    "position": "Goleiro",
+    "rarity": "Mítica",
+    "jersey": 1,
+    "attributes": {
+      "reflexos": 97,
+      "posicionamento": 95,
+      "jogoAereo": 92,
+      "saidaGol": 94,
+      "reposicao": 86,
+      "fisico": 90,
+      "inteligencia": 94
+    },
+    "traits": [
+      "Aranha Negra",
+      "Pegador de Pênaltis",
+      "Líbero de Área"
+    ],
+    "description": "Único goleiro vencedor da Bola de Ouro, revolucionou a posição comandando a área e iniciando contra-ataques."
+  },
+  {
+    "id": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "shortName": "Buffon",
+    "nationality": "Itália",
+    "era": "2003-2006",
+    "position": "Goleiro",
+    "rarity": "Lendária",
+    "jersey": 1,
+    "attributes": {
+      "reflexos": 95,
+      "posicionamento": 96,
+      "jogoAereo": 91,
+      "saidaGol": 90,
+      "reposicao": 82,
+      "fisico": 89,
+      "inteligencia": 95
+    },
+    "traits": [
+      "Muralha Italiana",
+      "Mano a Mano",
+      "Liderança"
+    ],
+    "description": "Posicionamento perfeito e reflexos felinos em chutes à queima-roupa durante o auge na Juventus e na Copa de 2006."
+  },
+  {
+    "id": "manuel-neuer",
+    "name": "Manuel Neuer",
+    "shortName": "Neuer",
+    "nationality": "Alemanha",
+    "era": "2013-2016",
+    "position": "Goleiro",
+    "rarity": "Épica",
+    "jersey": 1,
+    "attributes": {
+      "reflexos": 93,
+      "posicionamento": 92,
+      "jogoAereo": 92,
+      "saidaGol": 98,
+      "reposicao": 96,
+      "fisico": 91,
+      "inteligencia": 94
+    },
+    "traits": [
+      "Goleiro-Linha",
+      "Reposição Rápida",
+      "Envergadura"
+    ],
+    "description": "Redefiniu o goleiro moderno atuando adiantado na cobertura da zaga e distribuindo o jogo com os pés."
+  },
+  {
+    "id": "dida",
+    "name": "Dida",
+    "shortName": "Dida",
+    "nationality": "Brasil",
+    "era": "2003-2005",
+    "position": "Goleiro",
+    "rarity": "Comum",
+    "jersey": 1,
+    "attributes": {
+      "reflexos": 91,
+      "posicionamento": 88,
+      "jogoAereo": 87,
+      "saidaGol": 86,
+      "reposicao": 80,
+      "fisico": 89,
+      "inteligencia": 86
+    },
+    "traits": [
+      "Frieza nos Pênaltis",
+      "Alcance Longo"
+    ],
+    "description": "Goleiro ágil, seguro pelo alto e especialista em decisões por pênaltis no auge pelo Milan."
+  },
+  {
+    "id": "juninho-pernambucano",
+    "name": "Juninho Pernambucano",
+    "shortName": "Juninho",
+    "nationality": "Brasil",
+    "era": "2003-2007",
+    "position": "Meio-campista",
+    "rarity": "Comum",
+    "jersey": 8,
+    "attributes": {
+      "velocidade": 76,
+      "finalizacao": 89,
+      "drible": 84,
+      "passe": 92,
+      "fisico": 78,
+      "defesa": 70,
+      "inteligencia": 91
+    },
+    "traits": [
+      "Rei das Faltas",
+      "Folha Seca",
+      "Bola Parada Letal"
+    ],
+    "description": "O maior cobrador de faltas da história, transformando qualquer infração intermediária em chance real de gol."
+  }
+]
